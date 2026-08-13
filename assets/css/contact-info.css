@@ -1,0 +1,1191 @@
+/*====================================================*
+SCHEDULE A VISIT SECTION
+====================================================*/
+
+.contact-visit {
+
+    position: relative;
+
+    width: 100%;
+
+    min-height: 780px;
+
+    background: #ffffff;
+
+    overflow: hidden;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/*====================================================*
+BACKGROUND AREA
+====================================================*/
+
+.contact-visit-background {
+
+    margin-top: 3px;
+
+    position: absolute;
+
+    top: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    display: flex;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/*====================================================*
+LEFT BACKGROUND IMAGE
+====================================================*/
+
+.contact-visit-image {
+
+    position: absolute;
+
+    top: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    overflow: hidden;
+
+    z-index: 1;
+
+}
+
+
+
+/*====================================================*
+BACKGROUND IMAGE
+====================================================*/
+
+.contact-visit-image img {
+
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center;
+
+}
+
+
+
+/*====================================================*
+RIGHT MAP
+====================================================*/
+
+.contact-visit-map {
+
+    position: absolute;
+
+    top: 15px;
+
+    right: 0;
+
+    width: 50%;
+
+    height: calc(100% - 30px);
+
+    overflow: hidden;
+
+    z-index: 2;
+
+}
+
+
+
+/*====================================================*
+MAP IFRAME
+====================================================*/
+
+.contact-visit-map iframe {
+
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    border: 0;
+
+}
+
+
+
+/*====================================================*
+FORM CONTAINER
+====================================================*/
+
+.contact-visit-container {
+
+    position: relative;
+
+    z-index: 5;
+
+    width: 100%;
+
+    min-height: 720px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    box-sizing: border-box;
+
+    pointer-events: none;
+
+}
+
+
+
+/*====================================================*
+FORM
+====================================================*/
+
+.contact-visit-form {
+
+    width: 430px;
+
+    max-width: 90%;
+
+    padding: 30px 28px;
+
+    background: #ffffff;
+
+    border-radius: 14px;
+
+    box-sizing: border-box;
+
+    box-shadow:
+        0 10px 35px rgba(0, 0, 0, 0.10);
+
+    pointer-events: auto;
+
+    transform: translateX(-300px);
+
+}
+
+
+
+/*====================================================*
+FORM TITLE
+====================================================*/
+
+.contact-visit-form h2 {
+
+    margin:
+        0 0 25px;
+
+    color: #080808;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size: 34px;
+
+    font-weight: 600;
+
+    line-height: 1.2;
+
+}
+
+
+
+/*====================================================*
+INPUT FIELD
+====================================================*/
+
+.contact-visit-field {
+
+    position: relative;
+
+    width: 100%;
+
+    height: 52px;
+
+    margin-bottom: 16px;
+
+}
+
+
+
+/*====================================================*
+INPUT / SELECT
+====================================================*/
+
+.contact-visit-field input,
+.contact-visit-field select {
+
+    width: 100%;
+
+    height: 100%;
+
+    padding:
+        0 48px 0 18px;
+
+    box-sizing: border-box;
+
+    border:
+        1px solid #65757b;
+
+    border-radius: 28px;
+
+    outline: none;
+
+    background: #ffffff;
+
+    color: #19313a;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size: 13px;
+
+    font-weight: 400;
+
+}
+
+
+
+/*====================================================*
+PLACEHOLDER
+====================================================*/
+
+.contact-visit-field input::placeholder {
+
+    color: #19313a;
+
+    opacity: 1;
+
+}
+
+
+
+/*====================================================*
+SELECT
+====================================================*/
+
+.contact-visit-field select {
+
+    appearance: none;
+
+    -webkit-appearance: none;
+
+    cursor: pointer;
+
+}
+
+
+
+/*====================================================*
+FIELD ICON
+====================================================*/
+
+.contact-visit-field i {
+
+    position: absolute;
+
+    top: 50%;
+
+    right: 17px;
+
+    transform:
+        translateY(-50%);
+
+    color: #19313a;
+
+    font-size: 16px;
+
+    line-height: 1;
+
+    pointer-events: none;
+
+}
+
+
+
+/*====================================================*
+SELECT ARROW
+====================================================*/
+
+.contact-visit-arrow {
+
+    position: absolute;
+
+    top: 50%;
+
+    right: 18px;
+
+    transform:
+        translateY(-50%);
+
+    color: #19313a;
+
+    font-size: 13px;
+
+    line-height: 1;
+
+    pointer-events: none;
+
+}
+
+
+
+/*====================================================*
+MESSAGE
+====================================================*/
+
+.contact-visit-message {
+
+    position: relative;
+
+    width: 100%;
+
+    height: 125px;
+
+    margin-bottom: 24px;
+
+}
+
+
+
+/*====================================================*
+TEXTAREA
+====================================================*/
+
+.contact-visit-message textarea {
+
+    width: 100%;
+
+    height: 100%;
+
+    padding:
+        15px 45px 15px 18px;
+
+    box-sizing: border-box;
+
+    resize: none;
+
+    outline: none;
+
+    border:
+        1px solid #65757b;
+
+    border-radius: 12px;
+
+    background: #ffffff;
+
+    color: #19313a;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size: 13px;
+
+}
+
+
+
+/*====================================================*
+MESSAGE PLACEHOLDER
+====================================================*/
+
+.contact-visit-message textarea::placeholder {
+
+    color: #19313a;
+
+    opacity: 1;
+
+}
+
+
+
+/*====================================================*
+MESSAGE ICON
+====================================================*/
+
+.contact-visit-message i {
+
+    position: absolute;
+
+    top: 17px;
+
+    right: 17px;
+
+    color: #19313a;
+
+    font-size: 16px;
+
+    line-height: 1;
+
+    pointer-events: none;
+
+}
+
+
+
+/*====================================================*
+SUBMIT BUTTON
+====================================================*/
+
+.contact-visit-submit {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    height: 48px;
+
+    padding:
+        0 20px;
+
+    border: none;
+
+    border-radius: 25px;
+
+    background: #19313a;
+
+    color: #ffffff;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease;
+
+}
+
+
+
+/*====================================================*
+BUTTON HOVER
+====================================================*/
+
+.contact-visit-submit:hover {
+
+    background: #294b56;
+
+    transform:
+        translateY(-2px);
+
+}
+
+
+
+/*====================================================*
+BUTTON ICON
+====================================================*/
+
+.contact-visit-submit i {
+
+    font-size: 13px;
+
+}
+
+
+
+/*====================================================*
+TABLET
+====================================================*/
+
+@media (max-width: 1100px) {
+
+    .contact-visit {
+
+        min-height: 620px;
+
+    }
+
+
+    .contact-visit-map {
+
+        top: 12px;
+
+        height: calc(100% - 24px);
+
+    }
+
+
+    .contact-visit-container {
+
+        min-height: 620px;
+
+    }
+
+
+    .contact-visit-form {
+
+        width: 370px;
+
+        padding:
+            28px 25px;
+
+    }
+
+
+    .contact-visit-form h2 {
+
+        font-size: 31px;
+
+    }
+
+}
+
+
+
+/*====================================================*
+TABLET / SMALL DESKTOP
+====================================================*/
+
+@media (max-width: 900px) {
+
+    .contact-visit {
+
+        min-height: 580px;
+
+    }
+
+
+    .contact-visit-container {
+
+        min-height: 580px;
+
+    }
+
+
+    .contact-visit-form {
+
+        width: 350px;
+
+    }
+
+
+    .contact-visit-form h2 {
+
+        font-size: 29px;
+
+    }
+
+}
+
+/*====================================================*
+MOBILE RESPONSIVE
+====================================================*/
+
+@media (max-width: 768px) {
+
+    /*----------------------------------------------
+    MAIN SECTION
+    ----------------------------------------------*/
+
+    .contact-visit {
+
+        width: 100%;
+
+        min-height: auto;
+
+        padding:
+            0 0 20px;
+
+        background: #29444c;
+
+        overflow: hidden;
+
+    }
+
+
+    /*----------------------------------------------
+    BACKGROUND AREA
+    ----------------------------------------------*/
+
+    .contact-visit-background {
+
+        position: relative;
+
+        top: auto;
+
+        left: auto;
+
+        width: 100%;
+
+        height: auto;
+
+        margin: 0;
+
+        display: flex;
+
+        flex-direction: column;
+
+    }
+
+
+    /*----------------------------------------------
+    FULL BACKGROUND IMAGE
+    ----------------------------------------------*/
+
+    .contact-visit-image {
+
+        position: relative;
+
+        top: auto;
+
+        left: auto;
+
+        width: 100%;
+
+        height: 535px;
+
+        overflow: hidden;
+
+        z-index: 1;
+
+    }
+
+
+    .contact-visit-image img {
+
+        display: block;
+
+        width: 100%;
+
+        height: 100%;
+
+        object-fit: cover;
+
+        object-position: center;
+
+    }
+
+
+    /*----------------------------------------------
+    MAP
+    ----------------------------------------------*/
+
+    .contact-visit-map {
+
+        position: relative;
+
+        top: auto;
+
+        right: auto;
+
+        width: calc(100% - 0px);
+
+        height: 365px;
+
+        margin: 0 ;
+
+        overflow: hidden;
+
+        z-index: 2;
+
+    }
+
+
+    /*----------------------------------------------
+    MAP IFRAME
+    ----------------------------------------------*/
+
+    .contact-visit-map iframe {
+
+        display: block;
+
+        width: 100%;
+
+        height: 100%;
+
+        border: 0;
+
+    }
+
+
+    /*----------------------------------------------
+    FORM CONTAINER
+    ----------------------------------------------*/
+
+    .contact-visit-container {
+
+        position: absolute;
+
+        top: 0;
+
+        left: 0;
+
+        width: 100%;
+
+        height: 535px;
+
+        min-height: 0;
+
+        margin: 0;
+
+        padding: 0;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        z-index: 5;
+
+        pointer-events: none;
+
+        box-sizing: border-box;
+
+    }
+
+
+    /*----------------------------------------------
+    FORM
+    ----------------------------------------------*/
+
+    .contact-visit-form {
+
+        position: relative;
+
+        width: 82%;
+
+        max-width: 390px;
+
+        margin: 0;
+
+        padding:
+            24px 24px 25px;
+
+        background: #ffffff;
+
+        border-radius: 13px;
+
+        box-sizing: border-box;
+
+        transform: none;
+
+        box-shadow:
+            0 8px 25px rgba(0, 0, 0, 0.12);
+
+        pointer-events: auto;
+
+    }
+
+
+    /*----------------------------------------------
+    FORM TITLE
+    ----------------------------------------------*/
+
+    .contact-visit-form h2 {
+
+        margin:
+            0 0 20px;
+
+        font-size: 25px;
+
+        font-weight: 600;
+
+        line-height: 1.2;
+
+    }
+
+
+    /*----------------------------------------------
+    INPUT FIELD
+    ----------------------------------------------*/
+
+    .contact-visit-field {
+
+        position: relative;
+
+        width: 100%;
+
+        height: 38px;
+
+        margin-bottom: 12px;
+
+    }
+
+
+    /*----------------------------------------------
+    INPUT / SELECT
+    ----------------------------------------------*/
+
+    .contact-visit-field input,
+    .contact-visit-field select {
+
+        width: 100%;
+
+        height: 100%;
+
+        padding:
+            0 38px 0 14px;
+
+        border:
+            1px solid #65757b;
+
+        border-radius: 22px;
+
+        font-size: 10px;
+
+    }
+
+
+    /*----------------------------------------------
+    FIELD ICON
+    ----------------------------------------------*/
+
+    .contact-visit-field i {
+
+        position: absolute;
+
+        top: 50%;
+
+        right: 13px;
+
+        transform:
+            translateY(-50%);
+
+        color: #19313a;
+
+        font-size: 11px;
+
+        pointer-events: none;
+
+    }
+
+
+    /*----------------------------------------------
+    SELECT ARROW
+    ----------------------------------------------*/
+
+    .contact-visit-arrow {
+
+        right: 14px;
+
+        font-size: 9px;
+
+    }
+
+
+    /*----------------------------------------------
+    MESSAGE
+    ----------------------------------------------*/
+
+    .contact-visit-message {
+
+        position: relative;
+
+        width: 100%;
+
+        height: 95px;
+
+        margin-bottom: 20px;
+
+    }
+
+
+    /*----------------------------------------------
+    TEXTAREA
+    ----------------------------------------------*/
+
+    .contact-visit-message textarea {
+
+        width: 100%;
+
+        height: 100%;
+
+        padding:
+            12px 38px 12px 14px;
+
+        border:
+            1px solid #65757b;
+
+        border-radius: 10px;
+
+        font-size: 10px;
+
+    }
+
+
+    /*----------------------------------------------
+    MESSAGE ICON
+    ----------------------------------------------*/
+
+    .contact-visit-message i {
+
+        position: absolute;
+
+        top: 13px;
+
+        right: 13px;
+
+        color: #19313a;
+
+        font-size: 11px;
+
+        pointer-events: none;
+
+    }
+
+
+    /*----------------------------------------------
+    SUBMIT BUTTON
+    ----------------------------------------------*/
+
+    .contact-visit-submit {
+
+        display: inline-flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        gap: 6px;
+
+        height: 34px;
+
+        padding:
+            0 14px;
+
+        border: none;
+
+        border-radius: 20px;
+
+        font-size: 9px;
+
+    }
+
+
+    /*----------------------------------------------
+    BUTTON ICON
+    ----------------------------------------------*/
+
+    .contact-visit-submit i {
+
+        font-size: 9px;
+
+    }
+
+}
+
+
+
+/*====================================================*
+SMALL MOBILE
+====================================================*/
+
+@media (max-width: 480px) {
+
+    .contact-visit {
+
+        padding:
+            0 0 18px;
+
+    }
+
+
+    /*----------------------------------------------
+    BACKGROUND IMAGE
+    ----------------------------------------------*/
+
+    .contact-visit-image {
+
+        width: 100%;
+
+        height: 535px;
+
+    }
+
+
+    /*----------------------------------------------
+    FORM CONTAINER
+    ----------------------------------------------*/
+
+    .contact-visit-container {
+
+        height: 535px;
+
+    }
+
+
+    /*----------------------------------------------
+    FORM
+    ----------------------------------------------*/
+
+    .contact-visit-form {
+
+        width: 82%;
+
+        max-width: 330px;
+
+        padding:
+            23px 23px 24px;
+
+        border-radius: 13px;
+
+    }
+
+
+    /*----------------------------------------------
+    TITLE
+    ----------------------------------------------*/
+
+    .contact-visit-form h2 {
+
+        font-size: 24px;
+
+        margin-bottom: 19px;
+
+    }
+
+
+    /*----------------------------------------------
+    FIELDS
+    ----------------------------------------------*/
+
+    .contact-visit-field {
+
+        height: 38px;
+
+        margin-bottom: 12px;
+
+    }
+
+
+    .contact-visit-field input,
+    .contact-visit-field select {
+
+        font-size: 10px;
+
+    }
+
+
+    /*----------------------------------------------
+    MESSAGE
+    ----------------------------------------------*/
+
+    .contact-visit-message {
+
+        height: 95px;
+
+        margin-bottom: 19px;
+
+    }
+
+
+    /*----------------------------------------------
+    MAP
+    ----------------------------------------------*/
+
+    .contact-visit-map {
+
+        width: calc(100% - 30px);
+
+        height: 365px;
+
+        margin:
+            0 15px;
+
+    }
+
+
+    /*----------------------------------------------
+    BUTTON
+    ----------------------------------------------*/
+
+    .contact-visit-submit {
+
+        height: 34px;
+
+        font-size: 9px;
+
+    }
+
+}
+
+
+
+/*====================================================*
+VERY SMALL MOBILE
+====================================================*/
+
+@media (max-width: 360px) {
+
+    .contact-visit-map {
+
+        width: calc(100% - 24px);
+
+        height: 330px;
+
+        margin:
+            0 12px;
+
+    }
+
+
+    .contact-visit-image {
+
+        height: 510px;
+
+    }
+
+
+    .contact-visit-container {
+
+        height: 510px;
+
+    }
+
+
+    .contact-visit-form {
+
+        width: 84%;
+
+        padding:
+            20px 18px 21px;
+
+    }
+
+
+    .contact-visit-form h2 {
+
+        font-size: 23px;
+
+    }
+
+}

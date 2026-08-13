@@ -1,0 +1,909 @@
+/*====================================================*
+CONTACT INFORMATION SECTION
+====================================================*/
+
+.contact-information-section {
+
+    width: 100%;
+
+    background: #aebfc4;
+
+    padding:
+        48px 0 120px;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+
+}
+
+
+
+/*====================================================*
+SECTION HEADING
+====================================================*/
+
+.contact-information-heading {
+
+    width: 100%;
+
+    text-align: center;
+
+    margin-bottom: 92px;
+
+}
+
+
+
+/*====================================================*
+SUBTITLE
+====================================================*/
+
+.contact-information-subtitle {
+
+    position: relative;
+
+    display: inline-block;
+
+    color: #263943;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size: 20px;
+
+    font-weight: 400;
+
+    line-height: 1.4;
+
+    padding:
+        0 0 12px;
+
+}
+
+
+
+/*====================================================*
+SUBTITLE TOP LINE
+====================================================*/
+
+.contact-information-subtitle::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: -12px;
+
+    left: 50%;
+
+    width: 40px;
+
+    height: 1px;
+
+    background: #263943;
+
+    transform:
+        translateX(-50%);
+
+}
+
+
+
+/*====================================================*
+SUBTITLE BOTTOM LINE
+====================================================*/
+
+.contact-information-subtitle::after {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: 0;
+
+    left: 50%;
+
+    width: 40px;
+
+    height: 1px;
+
+    background: #263943;
+
+    transform:
+        translateX(-50%);
+
+}
+
+
+
+/*====================================================*
+MAIN TITLE
+====================================================*/
+
+.contact-information-title {
+
+    margin:
+        25px 0 0;
+
+    color: #050505;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size: 58px;
+
+    font-weight: 600;
+
+    line-height: 1.15;
+
+    letter-spacing: -2px;
+
+}
+
+
+
+/*====================================================*
+CONTACT INFORMATION CONTAINER
+====================================================*/
+
+.contact-information-container {
+
+    width: 85%;
+
+    max-width: 1400px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 30px;
+
+    align-items: start;
+
+}
+
+
+
+/*====================================================*
+CONTACT CARD
+====================================================*/
+
+.contact-information-card {
+
+    width: 100%;
+
+    min-height: 162px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    padding:
+        28px 30px;
+
+    box-sizing: border-box;
+
+    background: #192f3a;
+
+    border-radius: 9px;
+
+}
+
+
+
+/*====================================================*
+PHONE CARD
+====================================================*/
+
+.contact-information-card:nth-child(2) {
+
+    min-height: 198px;
+
+}
+
+
+
+/*====================================================*
+IMAGE CIRCLE
+====================================================*/
+
+.contact-information-image {
+
+    width: 85px;
+
+    height: 85px;
+
+    flex:
+        0 0 85px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border:
+        1px solid rgba(255, 255, 255, 0.22);
+
+    border-radius: 50%;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/*====================================================*
+IMAGE
+====================================================*/
+
+.contact-information-image img {
+
+    display: block;
+
+    width: 48px;
+
+    height: 48px;
+
+    object-fit: contain;
+
+}
+
+
+
+/*====================================================*
+CONTENT
+====================================================*/
+
+.contact-information-content {
+
+    min-width: 0;
+
+    flex: 1;
+
+}
+
+
+
+/*====================================================*
+CARD TITLE
+====================================================*/
+
+.contact-information-content h3 {
+
+    margin:
+        0 0 12px;
+
+    color: #ffffff;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size: 21px;
+
+    font-weight: 600;
+
+    line-height: 1.3;
+
+}
+
+
+
+/*====================================================*
+CARD TEXT
+====================================================*/
+
+.contact-information-content p {
+
+    margin: 0;
+
+    color: #aebfc4;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size: 17px;
+
+    font-weight: 500;
+
+    line-height: 1.95;
+
+}
+
+
+
+/*====================================================*
+LARGE DESKTOP
+====================================================*/
+
+@media (max-width: 1400px) {
+
+    .contact-information-section {
+
+        padding:
+            45px 0 120px;
+
+    }
+
+
+    .contact-information-heading {
+
+        margin-bottom: 80px;
+
+    }
+
+
+    .contact-information-title {
+
+        font-size: 54px;
+
+    }
+
+
+    .contact-information-container {
+
+        width: 90%;
+
+        gap: 28px;
+
+    }
+
+
+    .contact-information-card {
+
+        padding:
+            26px;
+
+    }
+
+
+    .contact-information-image {
+
+        width: 82px;
+
+        height: 82px;
+
+        flex-basis: 82px;
+
+    }
+
+
+    .contact-information-image img {
+
+        width: 44px;
+
+        height: 44px;
+
+    }
+
+
+    .contact-information-content h3 {
+
+        font-size: 21px;
+
+    }
+
+
+    .contact-information-content p {
+
+        font-size: 17px;
+
+    }
+
+}
+
+
+
+/*====================================================*
+TABLET / SMALL DESKTOP
+====================================================*/
+
+@media (max-width: 1200px) {
+
+    .contact-information-section {
+
+        padding:
+            45px 0 100px;
+
+    }
+
+
+    .contact-information-heading {
+
+        margin-bottom: 65px;
+
+    }
+
+
+    .contact-information-title {
+
+        font-size: 48px;
+
+        letter-spacing: -1.5px;
+
+    }
+
+
+    .contact-information-container {
+
+        width: 90%;
+
+        grid-template-columns:
+            repeat(3, 1fr);
+
+        gap: 20px;
+
+    }
+
+
+    .contact-information-card {
+
+        min-height: 150px;
+
+        gap: 15px;
+
+        padding:
+            22px;
+
+    }
+
+
+    .contact-information-card:nth-child(2) {
+
+        min-height: 185px;
+
+    }
+
+
+    .contact-information-image {
+
+        width: 70px;
+
+        height: 70px;
+
+        flex-basis: 70px;
+
+    }
+
+
+    .contact-information-image img {
+
+        width: 38px;
+
+        height: 38px;
+
+    }
+
+
+    .contact-information-content h3 {
+
+        margin-bottom: 8px;
+
+        font-size: 18px;
+
+    }
+
+
+    .contact-information-content p {
+
+        font-size: 14px;
+
+        line-height: 1.8;
+
+    }
+
+}
+
+
+
+/*====================================================*
+TABLET
+====================================================*/
+
+@media (max-width: 992px) {
+
+    .contact-information-section {
+
+        padding:
+            45px 0 85px;
+
+    }
+
+
+    .contact-information-heading {
+
+        margin-bottom: 55px;
+
+    }
+
+
+    .contact-information-subtitle {
+
+        font-size: 17px;
+
+    }
+
+
+    .contact-information-title {
+
+        margin-top: 22px;
+
+        font-size: 42px;
+
+    }
+
+
+    .contact-information-container {
+
+        width: 90%;
+
+        grid-template-columns:
+            1fr;
+
+        gap: 18px;
+
+    }
+
+
+    .contact-information-card,
+
+    .contact-information-card:nth-child(2) {
+
+        min-height: 145px;
+
+    }
+
+
+    .contact-information-image {
+
+        width: 72px;
+
+        height: 72px;
+
+        flex-basis: 72px;
+
+    }
+
+
+    .contact-information-image img {
+
+        width: 40px;
+
+        height: 40px;
+
+    }
+
+
+    .contact-information-content h3 {
+
+        font-size: 20px;
+
+    }
+
+
+    .contact-information-content p {
+
+        font-size: 15px;
+
+    }
+
+}
+
+
+
+/*====================================================*
+MOBILE
+====================================================*/
+
+@media (max-width: 768px) {
+
+    .contact-information-section {
+
+        padding:
+            45px 0 70px;
+
+    }
+
+
+    .contact-information-heading {
+
+        margin-bottom: 45px;
+
+        padding:
+            0 20px;
+
+        box-sizing: border-box;
+
+    }
+
+
+    .contact-information-subtitle {
+
+        font-size: 15px;
+
+    }
+
+
+    .contact-information-subtitle::before,
+
+    .contact-information-subtitle::after {
+
+        width: 34px;
+
+    }
+
+
+    .contact-information-title {
+
+        margin-top: 20px;
+
+        font-size: 35px;
+
+        letter-spacing: -1px;
+
+    }
+
+
+    .contact-information-container {
+
+        width: 90%;
+
+        display: flex;
+
+        flex-direction: column;
+
+        gap: 16px;
+
+    }
+
+
+    .contact-information-card,
+
+    .contact-information-card:nth-child(2) {
+
+        min-height: 135px;
+
+        gap: 17px;
+
+        padding:
+            20px;
+
+        border-radius: 9px;
+
+    }
+
+
+    .contact-information-image {
+
+        width: 64px;
+
+        height: 64px;
+
+        flex:
+            0 0 64px;
+
+    }
+
+
+    .contact-information-image img {
+
+        width: 35px;
+
+        height: 35px;
+
+    }
+
+
+    .contact-information-content h3 {
+
+        margin-bottom: 7px;
+
+        font-size: 18px;
+
+    }
+
+
+    .contact-information-content p {
+
+        font-size: 13px;
+
+        line-height: 1.75;
+
+    }
+
+}
+
+
+
+/*====================================================*
+SMALL MOBILE
+====================================================*/
+
+@media (max-width: 480px) {
+
+    .contact-information-section {
+
+        padding:
+            40px 0 60px;
+
+    }
+
+
+    .contact-information-heading {
+
+        margin-bottom: 38px;
+
+    }
+
+
+    .contact-information-subtitle {
+
+        font-size: 14px;
+
+    }
+
+
+    .contact-information-title {
+
+        margin-top: 18px;
+
+        font-size: 30px;
+
+        letter-spacing: -0.8px;
+
+    }
+
+
+    .contact-information-container {
+
+        width: 92%;
+
+        gap: 14px;
+
+    }
+
+
+    .contact-information-card,
+
+    .contact-information-card:nth-child(2) {
+
+        min-height: 125px;
+
+        gap: 14px;
+
+        padding:
+            17px;
+
+    }
+
+
+    .contact-information-image {
+
+        width: 57px;
+
+        height: 57px;
+
+        flex:
+            0 0 57px;
+
+    }
+
+
+    .contact-information-image img {
+
+        width: 31px;
+
+        height: 31px;
+
+    }
+
+
+    .contact-information-content h3 {
+
+        margin-bottom: 6px;
+
+        font-size: 16px;
+
+    }
+
+
+    .contact-information-content p {
+
+        font-size: 11px;
+
+        line-height: 1.7;
+
+    }
+
+}
+
+
+
+/*====================================================*
+VERY SMALL MOBILE
+====================================================*/
+
+@media (max-width: 360px) {
+
+    .contact-information-section {
+
+        padding:
+            35px 0 50px;
+
+    }
+
+
+    .contact-information-title {
+
+        font-size: 27px;
+
+    }
+
+
+    .contact-information-container {
+
+        width: 92%;
+
+    }
+
+
+    .contact-information-card,
+
+    .contact-information-card:nth-child(2) {
+
+        min-height: 115px;
+
+        gap: 12px;
+
+        padding:
+            14px;
+
+    }
+
+
+    .contact-information-image {
+
+        width: 50px;
+
+        height: 50px;
+
+        flex-basis: 50px;
+
+    }
+
+
+    .contact-information-image img {
+
+        width: 27px;
+
+        height: 27px;
+
+    }
+
+
+    .contact-information-content h3 {
+
+        font-size: 15px;
+
+    }
+
+
+    .contact-information-content p {
+
+        font-size: 10px;
+
+        line-height: 1.65;
+
+    }
+
+}
